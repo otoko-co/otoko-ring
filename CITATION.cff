@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reuse or cite this material, please credit it as below."
+type: dataset
+title: "Otoko ring: open-source testicular thermal contraception"
+abstract: >-
+  Open-source materials on testicular thermal contraception, a male
+  contraception method, published by Otoko, a French nonprofit association:
+  guides for making and putting on the silicone ring, photos, and links to the
+  3D models. The ring is a handmade device without CE marking, not a medical
+  device; medical follow-up with laboratory semen analyses is part of the method.
+authors:
+  - name: "Otoko - Contraception Autonome"
+    website: "https://otoko.co/"
+    email: "contact@otoko.co"
+    city: "Paris"
+    country: "FR"
+url: "https://otoko.co/"
+repository: "https://github.com/Otoko-dev/otoko-ring"
+license: CC-BY-4.0
+date-released: "2026-11-17"
+keywords:
+  - male contraception
+  - thermal contraception
+  - testicular thermal contraception
+  - contraception
+  - open-source hardware
+  - reproductive health
