@@ -15,7 +15,7 @@ authors:
     city: "Paris"
     country: "FR"
 url: "https://otoko.co/"
-repository: "https://github.com/Otoko-dev/otoko-ring"
+repository: "https://github.com/otoko-co/otoko-ring"
 license: CC-BY-4.0
 date-released: "2026-11-17"
 keywords:
