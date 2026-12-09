@@ -4,6 +4,8 @@
 
 This tutorial walks you through the Otoko Sakura mold set, from the 3D-printed counter-mold to a finished silicone ring. The last part explains what the ring is for, what the studies show, and why a semen analysis is the only way to know where you stand.
 
+The STL files are on Printables, as a test release: [Otoko Sakura molds, 13 sizes](https://www.printables.com/model/1948175-test-release-thermal-contraception-ring-mold-otoko). Share your makes and what fails in the comments there.
+
 Otoko is a French nonprofit association that documents testicular thermal contraception and passes it on in open source. The files are free to use under CC BY 4.0, commercial use included: credit "Otoko - Contraception Autonome" and link to https://otoko.co/.
 
 ## 1. What you are going to make

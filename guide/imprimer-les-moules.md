@@ -4,6 +4,8 @@
 
 Ce tutoriel suit le jeu de moules Sakura d'Otoko, du contre-moule imprimé en 3D jusqu'à l'anneau en silicone. La dernière partie dit à quoi sert l'anneau, ce que montrent les études, et pourquoi seul le spermogramme permet de savoir où tu en es.
 
+Les fichiers STL sont sur Printables, en version de test : [moules Otoko Sakura, 13 tailles](https://www.printables.com/model/1948175-test-release-thermal-contraception-ring-mold-otoko). Partage tes tirages et ce qui rate dans les commentaires.
+
 Otoko est une association loi 1901 qui documente la contraception testiculaire thermique et la transmet en open source. Les fichiers sont libres sous licence CC BY 4.0, usage commercial compris : crédite « Otoko - Contraception Autonome » et mets un lien vers https://otoko.co/.
 
 ## 1. Les trois étages du kit
