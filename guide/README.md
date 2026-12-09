@@ -2,6 +2,7 @@
 
 - [Making the ring](making-the-ring.md): materials, molds, the casting steps, sorting and safety.
 - [Putting on the ring](putting-on-the-ring.md): the gesture, taking it off, finding the size.
+- [Casting rings with the Sakura molds](printing-the-molds.md): from the 3D-printed counter-mold to the finished ring. In French: [Fabriquer ses anneaux avec les moules Sakura](imprimer-les-moules.md).
 
 These pages are summaries. The complete versions, kept up to date by Otoko:
 

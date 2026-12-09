@@ -31,6 +31,7 @@ La méthode tient dans un protocole que chacun.e peut reproduire. Les personnes 
 ## Ce que contient ce dépôt
 
 - [`guide/`](guide/) : comment l'anneau est fabriqué, et comment le mettre, avec les liens vers les pages complètes.
+- [`guide/imprimer-les-moules.md`](guide/imprimer-les-moules.md) : le tutoriel complet des moules Sakura, de l'impression 3D du contre-moule à l'anneau fini.
 - [`photos/`](photos/) : des photos d'anneaux.
 - [`LICENSE`](LICENSE) : Creative Commons Attribution 4.0 International.
 - [`CITATION.cff`](CITATION.cff) : comment citer ce projet.

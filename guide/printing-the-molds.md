@@ -1,3 +1,5 @@
+**English** · [Français](imprimer-les-moules.md)
+
 # Casting soft silicone rings for testicular lifting, from print to finished ring
 
 This tutorial walks you through the Otoko Sakura mold set, from the 3D-printed counter-mold to a finished silicone ring. The last part explains what the ring is for, what the studies show, and why a semen analysis is the only way to know where you stand.
