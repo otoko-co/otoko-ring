@@ -32,6 +32,7 @@ La méthode tient dans un protocole que chacun.e peut reproduire. Les personnes 
 
 - [`guide/`](guide/) : comment l'anneau est fabriqué, et comment le mettre, avec les liens vers les pages complètes.
 - [`guide/imprimer-les-moules.md`](guide/imprimer-les-moules.md) : le tutoriel complet des moules Sakura, de l'impression 3D du contre-moule à l'anneau fini.
+- Sur Printables, en version de test : [les moules Sakura, 13 tailles](https://www.printables.com/model/1948175-test-release-thermal-contraception-ring-mold-otoko), à télécharger, imprimer, commenter, et vos tirages à partager.
 - [`photos/`](photos/) : des photos d'anneaux.
 - [`LICENSE`](LICENSE) : Creative Commons Attribution 4.0 International.
 - [`CITATION.cff`](CITATION.cff) : comment citer ce projet.

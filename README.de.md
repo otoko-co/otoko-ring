@@ -31,6 +31,7 @@ Die Methode passt in ein Protokoll, das alle nachmachen können. Die Menschen, d
 ## Was dieses Repository enthält
 
 - [`guide/`](guide/): wie der Ring hergestellt und angelegt wird, mit Links zu den vollständigen Seiten (auf Englisch).
+- Auf Printables, Testversion: [die Sakura-Formen, 13 Größen](https://www.printables.com/model/1948175-test-release-thermal-contraception-ring-mold-otoko) (auf Englisch).
 - [`photos/`](photos/): Fotos von Ringen.
 - [`LICENSE`](LICENSE): Creative Commons Namensnennung 4.0 International.
 - [`CITATION.cff`](CITATION.cff): wie man dieses Projekt zitiert.

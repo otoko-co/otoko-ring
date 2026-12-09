@@ -31,6 +31,7 @@ El método cabe en un protocolo que cualquiera puede reproducir. Las personas qu
 ## Qué contiene este repositorio
 
 - [`guide/`](guide/): cómo se fabrica el anillo y cómo se pone, con enlaces a las páginas completas (en inglés).
+- En Printables, versión de prueba: [los moldes Sakura, 13 tallas](https://www.printables.com/model/1948175-test-release-thermal-contraception-ring-mold-otoko) (en inglés).
 - [`photos/`](photos/): fotos de anillos.
 - [`LICENSE`](LICENSE): Creative Commons Atribución 4.0 Internacional.
 - [`CITATION.cff`](CITATION.cff): cómo citar este proyecto.
